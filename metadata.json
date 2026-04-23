@@ -1,0 +1,9 @@
+{
+  "name": "HDRS - Hybrid Drive-by Retroreflectivity Scanner",
+  "description": "A system to detect lane markings and traffic signs, estimate retroreflectivity using hybrid illumination-brightness logic, and map road conditions in real-time.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
